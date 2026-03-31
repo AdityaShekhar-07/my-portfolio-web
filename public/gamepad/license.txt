@@ -1,0 +1,11 @@
+Model Information:
+* title:	Gamepad PS5 \ Hologram style 3D HUD
+* source:	https://sketchfab.com/3d-models/gamepad-ps5-hologram-style-3d-hud-02c4ab752bcf4227bead0e1e92431fd1
+* author:	tkkjee (https://sketchfab.com/tkkjee)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Gamepad PS5 \ Hologram style 3D HUD" (https://sketchfab.com/3d-models/gamepad-ps5-hologram-style-3d-hud-02c4ab752bcf4227bead0e1e92431fd1) by tkkjee (https://sketchfab.com/tkkjee) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
